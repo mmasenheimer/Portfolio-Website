@@ -6,6 +6,7 @@
   --clr-slate800: #1e293b;
   --clr-rose: #eac117;
   --clr-accent: #2dd4bf;
+  --clr-strong: #216f8a; /* highlighted (bold) words */
 
   /* rose (honey) rgb is rgb(234, 193, 23) */
   /* accent rgb is rgb(45, 212, 191) */
@@ -84,7 +85,7 @@ a:hover {
 }
 
 strong {
-  color: var(--clr-accent);
+  color: var(--clr-strong);
 }
 
 /*Scrollbar*/

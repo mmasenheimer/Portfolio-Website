@@ -1,11 +1,10 @@
 import LazyImage from "./LazyImage.jsx";
-import PillButton from "./PillButton.jsx";
 
 const FEATURED_IMAGES = [
   { src: "/images/lhc.jpg", alt: "LHC tunnel and detector" },
   {
-    src: "/images/neuralnetwork.jpg",
-    alt: "Neural network architecture diagram",
+    src: "/images/research-poster.jpg",
+    alt: "Research poster: Characterizing Latency of Quantized Models on AMD AI Engines for Particle Physics",
   },
 ];
 
@@ -27,13 +26,6 @@ const Featured = () => (
     <h2 className="featured__title">
       Trained Neural Networks for Particle Physics
     </h2>
-    <PillButton
-      className="featured__link"
-      href="/images/mmasenheimer_research.pdf"
-      target="_blank"
-    >
-      Check it out!
-    </PillButton>
 
     <div className="featured__body">
       <div className="featured__content text-pane">

@@ -3,7 +3,7 @@ import LazyImage from "./LazyImage.jsx";
 const About = () => (
   <section id="about" className="about container section">
     <div className="about__content text-pane">
-      <h2 className="about__title">A Little About Me</h2>
+      <h2 className="about__title">About Me</h2>
       <p className="about__description">
         I have academic experience in{" "}
         <strong>data structures & algorithms, discrete math,</strong>{" "}
@@ -44,9 +44,9 @@ const About = () => (
     <div className="about__img-wrapper">
       <LazyImage
         className="about__img"
-        placeholder="https://placehold.co/2556x2556"
-        src="/images/selfieimage.jpg"
-        alt="Another picture of Michael"
+        placeholder="https://placehold.co/1080x1429"
+        src="/images/about-mountain.jpg"
+        alt="Michael standing on a snowy summit above the clouds"
       />
     </div>
   </section>

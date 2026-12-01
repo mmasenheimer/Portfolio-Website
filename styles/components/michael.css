@@ -36,7 +36,7 @@
 }
 
 .michael__description strong {
-  color: #d6249f;
+  color: var(--clr-strong);
 }
 
 .michael__btn {
