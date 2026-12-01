@@ -5,7 +5,6 @@ import Home from "./pages/Home.jsx";
 import Experience from "./components/Experience.jsx";
 import Work from "./components/Work.jsx";
 import Leadership from "./components/Leadership.jsx";
-import Footer from "./components/Footer.jsx";
 import UnderConstruction from "./components/UnderConstruction.jsx";
 import Waves from "./components/Waves.jsx";
 // Canyon point-cloud background - kept for later, currently swapped for the waves
@@ -55,7 +54,6 @@ const App = () => (
         />
       </Routes>
     </main>
-    <Footer />
   </BrowserRouter>
 );
 

@@ -15,7 +15,6 @@ import "../styles/components/hyperspeed.css";
 import "../styles/components/work.css";
 import "../styles/components/masonry.css";
 import "../styles/components/contact.css";
-import "../styles/components/footer.css";
 import "../styles/components/mobile-nav.css";
 import "../styles/components/under-construction.css";
 import "../styles/components/waves.css";

@@ -59,12 +59,15 @@
 
 /* medium */
 @media (min-width: 768px) {
+  /* spread the items across the whole pane (gap is just the minimum) */
   .header__menu {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    width: 100%;
     list-style: none;
-    padding: 0;
-    gap: 2.5em;
+    padding: 0 1.5rem;
+    gap: 1.5em;
   }
 
   /* centre every item (links, divider, resume button) on one line
@@ -106,18 +109,11 @@
   .header__link {
     font-size: var(--size-base);
   }
-
-  .header__menu {
-    gap: 3.5em;
-  }
 }
 
 /* extra large */
-@media (min-width: 1280px) {
-  .header__menu {
-    gap: 5em;
-  }
-}
+/* @media (min-width: 1280px) {
+} */
 
 /* double xl */
 /* @media (min-width: 1536px) {

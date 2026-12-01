@@ -302,8 +302,24 @@ const Waves = ({
     });
     if (!container || !canvas || !gl) return undefined;
 
+    // If the browser kills the WebGL context (GPU reset, too many contexts,
+    // a struggling device) - or the shaders can't be set up at all - Chrome
+    // paints the dead canvas white. Hide it instead so the plain background
+    // behind it shows, and stop animating.
+    let lost = false;
+    const onContextLost = () => {
+      lost = true;
+      canvas.style.display = 'none';
+    };
+    canvas.addEventListener('webglcontextlost', onContextLost);
+    const giveUp = () => {
+      onContextLost();
+      return () => canvas.removeEventListener('webglcontextlost', onContextLost);
+    };
+    if (gl.isContextLost()) return giveUp();
+
     const program = link(gl);
-    if (!program) return undefined;
+    if (!program) return giveUp();
     const u = program.uniforms;
 
     const vao = gl.createVertexArray();
@@ -587,7 +603,7 @@ const Waves = ({
 
     const frame = now => {
       raf = 0;
-      if (!visible || document.hidden) return;
+      if (!visible || lost || document.hidden) return;
       const s = settingsRef.current;
       const dt = last ? clamp((now - last) / 1000, 0.0005, 0.05) : 1 / 60;
       last = now;
@@ -608,7 +624,7 @@ const Waves = ({
     };
 
     const wake = () => {
-      if (!raf && visible && !document.hidden) raf = requestAnimationFrame(frame);
+      if (!raf && visible && !lost && !document.hidden) raf = requestAnimationFrame(frame);
     };
 
     const resize = () => {
@@ -723,6 +739,7 @@ const Waves = ({
       document.documentElement.removeEventListener('pointerleave', onPointerLeave);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('scroll', onScroll);
+      canvas.removeEventListener('webglcontextlost', onContextLost);
       gl.deleteProgram(program.program);
       gl.deleteVertexArray(vao);
       gl.deleteTexture(texture);

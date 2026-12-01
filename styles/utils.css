@@ -121,8 +121,9 @@ main > .section:first-child {
   margin-top: 2rem;
 }
 
-main + .footer {
-  margin-top: 3rem;
+/* breathing room below the last section */
+main {
+  padding-bottom: 4rem;
 }
 
 .loading {
@@ -169,8 +170,8 @@ main + .footer {
   main > .section:first-child {
     margin-top: 3rem;
   }
-  main + .footer {
-    margin-top: 4rem;
+  main {
+    padding-bottom: 6rem;
   }
 }
 
