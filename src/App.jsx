@@ -7,12 +7,12 @@ import Work from "./components/Work.jsx";
 import Leadership from "./components/Leadership.jsx";
 import Footer from "./components/Footer.jsx";
 import UnderConstruction from "./components/UnderConstruction.jsx";
-// import Waves from "./components/Waves.jsx"; // swapped for the canyon scan below
-import MoonTripBackground from "./components/MoonTripBackground.jsx";
+import Waves from "./components/Waves.jsx";
+// Canyon point-cloud background - kept for later, currently swapped for the waves
+// import MoonTripBackground from "./components/MoonTripBackground.jsx";
 
 const App = () => (
   <BrowserRouter>
-    {/* Waves background - replaced by the canyon scan (MoonTripBackground) below.
     <div className="site-background" aria-hidden="true">
       <Waves
         lineColor="#20604f"
@@ -35,8 +35,7 @@ const App = () => (
         scrollFactor={1}
       />
     </div>
-    */}
-    <MoonTripBackground />
+    {/* <MoonTripBackground /> */}
     <ScrollToTop />
     <Navigation />
     <main>
