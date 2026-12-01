@@ -103,7 +103,7 @@ body::-webkit-scrollbar-track {
 }
 
 body::-webkit-scrollbar-thumb {
-  background-color: #d6249f;
+  background-color: var(--clr-strong);
   border-radius: 2px;
-  outline: 1px solid #d6249f;
+  outline: 1px solid var(--clr-strong);
 }
