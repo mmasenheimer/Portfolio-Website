@@ -71,10 +71,13 @@ button {
   color: inherit;
 }
 
+/* Links are underlined by default; buttons, nav links and the logo strip
+   turn it off in their own styles */
 a {
   color: var(--clr-rose);
   transition: color 0.3s;
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
   font-weight: 600;
 }
 

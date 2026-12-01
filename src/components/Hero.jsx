@@ -18,7 +18,7 @@ const Hero = () => (
       interned at IBM for a modern AI infrastructure storage product, and
       conduct ML research for CERN's Large Hadron Collider. I've also recently
       accepted an offer with IBM Storage Ceph on the RADOS team as a systems C++
-      developer in San Jose.
+      engineer in San Jose.
     </p>
     <PillButton
       className="michael__btn"

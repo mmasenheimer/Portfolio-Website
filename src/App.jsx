@@ -40,10 +40,7 @@ const App = () => (
     <main>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route
-          path="/experience"
-          element={<UnderConstruction><Experience /></UnderConstruction>}
-        />
+        <Route path="/experience" element={<Experience />} />
         <Route
           path="/projects"
           element={<UnderConstruction><Work /></UnderConstruction>}
