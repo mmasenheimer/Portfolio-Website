@@ -14,11 +14,9 @@ const Hero = () => (
     </h1>
     <p className="michael__description text-pane">
       I'm a Computer Science and Information Science student at the University
-      of Arizona, interested in{" "}
-      <strong>back-end and systems software engineering.</strong>
-      I've interned at <strong>IBM</strong> for a modern AI infrastructure
-      storage product, and conduct ML research for{" "}
-      <strong>CERN's Large Hadron Collider.</strong> I have also recently
+      of Arizona, interested in back-end and systems software engineering. I've
+      interned at IBM for a modern AI infrastructure storage product, and
+      conduct ML research for CERN's Large Hadron Collider. I've also recently
       accepted an offer with IBM Storage Ceph on the RADOS team as a systems C++
       developer in San Jose.
     </p>
