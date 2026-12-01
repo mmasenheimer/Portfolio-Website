@@ -6,9 +6,8 @@ const About = () => (
       <h2 className="about__title">About Me</h2>
       <p className="about__description">
         I have academic experience in{" "}
-        <strong>data structures & algorithms, discrete math,</strong>{" "}
-        calculus, and linear algebra along with project and research
-        experience in{" "}
+        <strong>data structures & algorithms, discrete math,</strong> calculus,
+        and linear algebra along with project and research experience in{" "}
         <strong>
           Java/Spring Boot, Python, C++, Node.js, and PostgreSQL/MongoDB.
         </strong>{" "}
@@ -25,26 +24,24 @@ const About = () => (
         <a href="https://lib.arizona.edu/catalyst" target="_blank">
           Libraries' student makerspace
         </a>{" "}
-        as the <strong>Maker Studio Fabrication Lead,</strong> leading a team
-        of 8 studio assistants across 3D printing, laser cutting, CNC
-        milling, and woodshop operations for 25 machines, and supporting 50+
-        students weekly with certifications and technical help. I also
-        co-lead a team of 15 as a{" "}
+        as the <strong>Maker Studio Fabrication Lead,</strong> leading a team of
+        8 studio assistants across 3D printing, laser cutting, CNC milling, and
+        woodshop operations for around 25 machines. I also co-lead a team of 15
+        as a{" "}
         <a
           href="https://cs.arizona.edu/cs-ambassador-program-csa"
           target="_blank"
         >
           Computer Science Lead Ambassador,
         </a>{" "}
-        developing OpenCV-based outreach activities for 2,000+ students
-        across 10 local K-12 schools. My goal is to make every student feel
-        supported and encouraged in their CS journey.
+        where I've participated in outreach, tabling, and "TED" style talks to
+        schools all around the greater Tucson area.
       </p>
     </div>
     <div className="about__img-wrapper">
       <LazyImage
         className="about__img"
-        placeholder="https://placehold.co/1080x1429"
+        placeholder="https://placehold.co/1080x1299"
         src="/images/about-mountain.jpg"
         alt="Michael standing on a snowy summit above the clouds"
       />

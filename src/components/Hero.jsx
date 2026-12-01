@@ -13,16 +13,14 @@ const Hero = () => (
       <br />
     </h1>
     <p className="michael__description text-pane">
-      I'm a Computer Science and Information Science student at the
-      University of Arizona, interested in{" "}
-      <strong>backend development and machine learning.</strong> I bring
-      experience across both: I work on an enterprise Storage Defender
-      product at <strong>IBM,</strong> and conduct ML research for{" "}
-      <strong>CERN's Large Hadron Collider,</strong> investigating
-      hardware-deployed neural networks to identify relevant proton
-      collisions. I'm also interested in{" "}
-      <strong>full-stack engineering and security,</strong> and bring a
-      strong understanding of the software development lifecycle.
+      I'm a Computer Science and Information Science student at the University
+      of Arizona, interested in{" "}
+      <strong>back-end and systems software engineering.</strong>
+      I've interned at <strong>IBM</strong> for a modern AI infrastructure
+      storage product, and conduct ML research for{" "}
+      <strong>CERN's Large Hadron Collider.</strong> I have also recently
+      accepted an offer with IBM Storage Ceph on the RADOS team as a systems C++
+      developer in San Jose.
     </p>
     <PillButton
       className="michael__btn"

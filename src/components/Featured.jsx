@@ -16,6 +16,11 @@ const RESEARCH_TIMELINE = [
     label: "Optimized model via quantization and vectorization",
   },
   { date: "Mar 2026", label: "Aie4ml for network permutation testing" },
+  {
+    date: "Aug 2026",
+    label:
+      "Joined a research group with AMD and CERN scientists to work on application",
+  },
 ];
 
 const Featured = () => (
@@ -37,21 +42,18 @@ const Featured = () => (
             ATLAS Experiment,
           </a>{" "}
           one of the primary particle collision detectors on the LHC. Dr. Rachel
-          Hyneman and I research{" "}
+          Hyneman and I have been investigating{" "}
           <strong>quantized feedforward neural networks</strong> for the ATLAS
           forward calorimeter, using hardware-based machine learning to
           determine which proton collisions are worth keeping in real time.
         </p>
         <p className="featured__description">
-          I design and quantize custom feedforward neural networks in{" "}
-          <strong>C++ and PyTorch,</strong> then develop and maintain kernel
-          tile code and programmable logic on AMD Versal AI Engines to
-          orchestrate data flow and minimize bit-level overhead. Benchmarking
-          latency, throughput, and quantization tradeoffs across network
-          designs, our current pipeline achieves roughly{" "}
-          <strong>7 million packets per second at 97% accuracy,</strong> and
-          we're simulating deployment on Vitis FPGAs to support real-time
-          decision-making.
+          I've designed and quantized a few small feedforward neural networks in{" "}
+          <strong>C++ and QKeras,</strong> then develop the kernel code and on
+          AMD Versal AI Engines to orchestrate data flow. Benchmarking latency,
+          throughput, and quantization tradeoffs across network designs, our
+          current pipeline achieves roughly{" "}
+          <strong>7 million data points per second at ~97% accuracy.</strong>
         </p>
         <ol className="research-timeline">
           {RESEARCH_TIMELINE.map((node) => (
